@@ -18,7 +18,7 @@ export function Footer() {
           {/* Brand */}
           <div>
             <h3 className="text-xl font-bold gradient-text mb-2">FA</h3>
-            <p className="text-muted-foreground">M. Filsaf Aelang Abilt - Full Stack Developer & Designer</p>
+            <p className="text-muted-foreground">M. Filsaf Aelang Abilt - Student & Full Stack Developer</p>
           </div>
 
           {/* Quick Links */}
