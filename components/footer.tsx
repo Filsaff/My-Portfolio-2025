@@ -1,14 +1,14 @@
 import Link from "next/link"
-import { Github, Linkedin, Mail, Twitter } from "lucide-react"
+import { Github, Linkedin, Mail, MessageCircle, Phone, Smartphone, Twitter } from "lucide-react"
 
 export function Footer() {
   const currentYear = new Date().getFullYear()
 
   const socialLinks = [
-    { icon: Github, href: "https://github.com/yourname", label: "GitHub" },
-    { icon: Linkedin, href: "https://linkedin.com/in/yourname", label: "LinkedIn" },
-    { icon: Twitter, href: "https://twitter.com/yourname", label: "Twitter" },
-    { icon: Mail, href: "mailto:your.email@example.com", label: "Email" },
+    { icon: Github, href: "https://github.com/filsaff", label: "GitHub" },
+    { icon: Linkedin, href: "https://www.linkedin.com/in/m-filsaf-aelang-abilt-07929836a", label: "LinkedIn" },
+    { icon: Mail, href: "mailto:filsafelang@gmail.com", label: "Email" },
+    { icon: MessageCircle, href: "https://wa.me/6287758718613", label: "Whatsapp" },
   ]
 
   return (

@@ -82,7 +82,7 @@ export function AboutSection() {
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li>• Fullstack Mobile Developer</li>
                 <li>• Scrum Master Asisstant</li>
-                <li>• Java Game Development</li>
+                <li>• Java Game Developer</li>
                 <li>• Junior Network Administrator</li>
               </ul>
             </div>
@@ -97,7 +97,8 @@ export function AboutSection() {
                 <Award className="w-6 h-6 text-accent group-hover:scale-110 transition-transform" />
               </div>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li>• Frontend: React, Next.js, TypeScript, Tailwind</li>
+              <li>• Mobile: Flutter, Dart</li>
+                <li>• Frontend: React, Next.js, Tailwind</li>
                 <li>• Backend: Node.js, Laravel, PostgreSQL</li>
                 <li>• Tools: Git, Figma, VsCode, AWS</li>
               </ul>

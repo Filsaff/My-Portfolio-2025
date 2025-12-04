@@ -135,7 +135,7 @@ export function EducationSection() {
               >
                 <div className="flex items-start justify-between mb-4">
                   <div>
-                    <h4 className="text-xl font-semibold group-hover:text-accent transition-colors">{item.school}</h4>
+                    <h4 className="text-xl font-semibold group-hover:text-primary transition-colors">{item.school}</h4>
                     <p className="text-accent font-medium mt-1">{item.degree}</p>
                     <p className="text-sm text-muted-foreground">{item.field}</p>
                   </div>

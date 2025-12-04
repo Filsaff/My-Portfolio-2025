@@ -17,25 +17,25 @@ const skillsData: SkillCategory[] = [
     name: "Mobile",
     icon: Database,
     color: "from-purple-500 to-pink-500",
-    skills: ["Flutter", "Dart", "Mobile UI/UX", "Firebase", "REST APIs", "SQLite"],
+    skills: ["Flutter", "Dart", "Mobile UI/UX", "REST APIs", "SQLite"],
   },
   {
     name: "Frontend",
     icon: Code2,
     color: "from-blue-500 to-cyan-500",
-    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Shadcn/ui", "Bootstrap"],
+    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Bootstrap"],
   },
   {
     name: "Backend",
     icon: Database,
     color: "from-purple-500 to-pink-500",
-    skills: ["Node.js", "Express", "PostgreSQL", "Laravel", "REST APIs", "MySQL"],
+    skills: ["Node.js", "PostgreSQL", "Laravel", "REST APIs", "MySQL"],
   },
   {
     name: "Design",
     icon: Palette,
     color: "from-orange-500 to-red-500",
-    skills: ["Figma", "UI/UX Design", "Prototyping", "Design Systems", "Accessibility", "Responsive Design"],
+    skills: ["Figma", "UI/UX Design", "Prototyping", "Design Systems", "Responsive Design"],
   },
 ]
 

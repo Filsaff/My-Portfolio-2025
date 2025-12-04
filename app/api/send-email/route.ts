@@ -1,4 +1,5 @@
 import { type NextRequest, NextResponse } from "next/server"
+import { Resend } from 'resend'
 
 // Email service configuration - Replace with your email service
 // This example uses Resend, but you can use SendGrid, Nodemailer, etc.
@@ -13,13 +14,13 @@ export async function POST(request: NextRequest) {
 
     // Example: Using Resend (install with: npm install resend)
     // Uncomment and configure this to use Resend
-    /*
-    import { Resend } from 'resend';
+    
+
     const resend = new Resend(process.env.RESEND_API_KEY);
 
     await resend.emails.send({
-      from: 'noreply@example.com',
-      to: 'your.email@example.com',
+      from: 'onboarding@resend.dev',
+      to: 'filsafelang@gmail.com',
       replyTo: email,
       subject: `New Contact: ${subject}`,
       html: `
@@ -31,7 +32,6 @@ export async function POST(request: NextRequest) {
         <p>${message.replace(/\n/g, '<br>')}</p>
       `,
     });
-    */
 
     // Example: Using Nodemailer
     // Uncomment and configure this to use Nodemailer

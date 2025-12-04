@@ -82,7 +82,7 @@ export function HeroSection() {
               <Link href="#contact">
                 <Button
                   variant="outline"
-                  className="w-full sm:w-auto h-11 px-6 md:px-8 text-sm md:text-base border-primary/30 hover:bg-primary/5 bg-white active:shadow-inner active:scale-95 transition-all"
+                  className="w-full sm:w-auto h-11 px-6 md:px-8 text-sm md:text-base border-primary/30 hover:bg-primary/5 hover:text-primary bg-white active:shadow-inner active:scale-95 transition-all"
                 >
                   Get In Touch
                 </Button>

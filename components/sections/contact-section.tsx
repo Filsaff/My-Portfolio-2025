@@ -3,7 +3,7 @@
 import type React from "react"
 
 import { useState } from "react"
-import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle } from "lucide-react"
+import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle, MessageCircle } from "lucide-react"
 
 export function ContactSection() {
   const [formData, setFormData] = useState({
@@ -80,7 +80,7 @@ export function ContactSection() {
 
         <div className="flex flex-wrap gap-2 md:gap-3 justify-center mb-12">
           <a
-            href="mailto:your.email@example.com"
+            href="mailto:filsafelang@gmail.com"
             className="inline-flex items-center gap-1.5 md:gap-2 px-3 md:px-4 py-2 rounded-lg bg-white border border-primary/30 hover:border-primary/50 hover:bg-primary/5 transition-all hover:shadow-md active:shadow-inner active:scale-95 text-xs md:text-sm"
           >
             <Mail className="w-4 h-4 text-primary flex-shrink-0" />
@@ -88,14 +88,21 @@ export function ContactSection() {
           </a>
 
           <a
-            href="tel:+1234567890"
+            href="tel:+6287758718613"
             className="inline-flex items-center gap-1.5 md:gap-2 px-3 md:px-4 py-2 rounded-lg bg-white border border-primary/30 hover:border-primary/50 hover:bg-primary/5 transition-all hover:shadow-md active:shadow-inner active:scale-95 text-xs md:text-sm"
           >
             <Phone className="w-4 h-4 text-primary flex-shrink-0" />
             <span className="font-medium hidden sm:inline">Phone</span>
           </a>
-
           <a
+            href="https://wa.me/6287758718613"
+            className="inline-flex items-center gap-1.5 md:gap-2 px-3 md:px-4 py-2 rounded-lg bg-white border border-primary/30 hover:border-primary/50 hover:bg-primary/5 transition-all hover:shadow-md active:shadow-inner active:scale-95 text-xs md:text-sm"
+          >
+            <MessageCircle className="w-4 h-4 text-primary flex-shrink-0" />
+            <span className="font-medium hidden sm:inline">Whatsapp</span>
+          </a>
+
+          {/* <a
             href="https://maps.google.com/?q=Jakarta,Indonesia"
             target="_blank"
             rel="noopener noreferrer"
@@ -103,7 +110,7 @@ export function ContactSection() {
           >
             <MapPin className="w-4 h-4 text-primary flex-shrink-0" />
             <span className="font-medium hidden sm:inline">Location</span>
-          </a>
+          </a> */}
         </div>
 
         {/* Contact Form */}
